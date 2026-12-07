@@ -1,18 +1,25 @@
-# Can Reciprocal RIS Perform as Non-Reciprocal RIS?
+# When Is Reciprocal RIS Optimal?
 
-This repository contains a [Lean 4](https://lean-lang.org) formalization of results in the paper
+This repository contains a [Lean 4](https://lean-lang.org) formalization of results in the journal paper
 
-> M. Nerini, J. Vidal Alegría, B. Clerckx, "[Can reciprocal RIS perform as non-reciprocal RIS?](https://arxiv.org/abs/2610.30896)," arXiv:2610.30896, 2026.
+> M. Nerini, J. Vidal Alegría, Z. Wu, B. Clerckx, "[When is reciprocal RIS optimal?](https://arxiv.org/abs/2610.30896)," arXiv:2610.30896, 2026.
+
+which extends the conference paper
+
+> M. Nerini, J. Vidal Alegría, B. Clerckx, "[Can reciprocal RIS perform as non-reciprocal RIS?](https://arxiv.org/abs/2610.30896v1)," arXiv:2610.30896v1, 2026.
+
+The journal paper is formalized in `ReciprocalRISJournal.lean` and the conference paper in `ReciprocalRISConference.lean`.
 
 ## Usage
 
 ### Online
 
-The Lean file `ReciprocalRIS.lean` is self-contained, as it only imports Mathlib. Therefore, it can be read, checked, and modified in the browser with [Lean 4 Web](https://live.lean-lang.org), without any installation, by following this link:
+Each Lean file is self-contained, as it only imports Mathlib. Therefore, it can be read, checked, and modified in the browser with [Lean 4 Web](https://live.lean-lang.org), without any installation, by following these links:
 
-- [Open `ReciprocalRIS.lean` in Lean 4 Web](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatteonerini%2Freciprocal-ris%2Fmain%2FReciprocalRIS.lean)
+- [Open `ReciprocalRISJournal.lean` in Lean 4 Web](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatteonerini%2Freciprocal-ris%2Fmain%2FReciprocalRISJournal.lean)
+- [Open `ReciprocalRISConference.lean` in Lean 4 Web](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatteonerini%2Freciprocal-ris%2Fmain%2FReciprocalRISConference.lean)
 
-Alternatively, copy its content and paste it into the Lean 4 Web editor.
+Alternatively, copy the content of a file and paste it into the Lean 4 Web editor.
 
 Lean 4 Web uses a recent version of Mathlib, which may differ from the one used in this repository (see [Requirements](#requirements)).
 
@@ -25,12 +32,12 @@ Lean 4 Web uses a recent version of Mathlib, which may differ from the one used 
    https://github.com/matteonerini/reciprocal-ris
    ```
 4. Select the directory where the project should be saved and a name for its folder (e.g., `reciprocal-ris`). The extension downloads the project and the precompiled Mathlib files, which takes a few minutes.
-5. After the download, accept the suggestion to open the project folder. When the file `ReciprocalRIS.lean` is opened, the Lean Infoview shows the proof state at the cursor position.
+5. After the download, accept the suggestion to open the project folder. When `ReciprocalRISJournal.lean` or `ReciprocalRISConference.lean` is opened, the Lean Infoview shows the proof state at the cursor position.
 
 ## Requirements
 
-- Lean `v4.36.0-rc1` (see [`lean-toolchain`](lean-toolchain))
-- Mathlib `v4.36.0-rc1` (see [`lakefile.toml`](lakefile.toml))
+- Lean `v4.36.0` (see [`lean-toolchain`](lean-toolchain))
+- Mathlib `v4.36.0` (see [`lakefile.toml`](lakefile.toml))
 
 ## Acknowledgment
 
